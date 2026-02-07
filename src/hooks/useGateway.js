@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useRef, useCallback } from "react";
+import { useState, useRef, useCallback, useEffect } from "react";
 import { createMessageId } from "@/lib/utils";
 import { LOBSTER_EMOJI } from "@/lib/constants";
 import { CHANNELS } from "@/lib/constants";
@@ -102,7 +102,9 @@ export function useGateway(config) {
   const statusRef = useRef(status);
   const activeChannel = CHANNELS[config.activeChannel];
 
-  statusRef.current = status;
+  useEffect(() => {
+    statusRef.current = status;
+  }, [status]);
 
   const addMessage = useCallback((role, content, extra = {}) => {
     setMessages((prev) => [

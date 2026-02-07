@@ -25,7 +25,7 @@ export function ChatHeader({ status, activeChannel, onSwitchChannel, onDisconnec
         <div>
           <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
             <h1 style={{ margin: 0, fontSize: 16, fontWeight: 800, color: theme.text, letterSpacing: "-0.3px" }}>
-              SteezBots
+              OpenClaw
             </h1>
             <span style={{ color: theme.gemini, fontWeight: 400, fontSize: 11, fontFamily: theme.codeFont }}>
               gemini-3

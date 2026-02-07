@@ -176,7 +176,7 @@ export function ConnectionPanel({ config, setConfig, onConnect, status }) {
         }}
       >
         <p style={{ fontSize: 12, color: theme.textDim, fontFamily: theme.codeFont, margin: 0, lineHeight: 1.8 }}>
-          <span style={{ color: theme.textMuted }}>// Quick setup</span>
+          <span style={{ color: theme.textMuted }}>{"// Quick setup"}</span>
           <br />
           <span style={{ color: theme.accent }}>$</span> npm i -g openclaw
           <br />
